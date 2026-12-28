@@ -1,4 +1,4 @@
 # VMS
 Visitor Management System
 <br/>
-Auther - Pradeep Chaturvedi
+Auther - Pradeep Chaturvedi (mToria)
