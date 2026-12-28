@@ -1,0 +1,49 @@
+/* src/design/tokens.css */
+:root {
+  /* Typography */
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Colors */
+  --color-primary: #0f172a;
+  --color-secondary: #475569;
+  --color-muted: #94a3b8;
+  --color-bg-page: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-nav-bg: #000000;
+  --color-nav-text: #ffffff;
+
+  /* Brand palette */
+  --color-head-office: #6366f1;
+  --color-office: #3b82f6;
+  --color-warehouse: #f59e0b;
+  --color-store: #10b981;
+  --color-plant: #f97316;
+
+  /* Branch badge backgrounds (22 hex opacity) */
+  --bg-head-office: #6366f122;
+  --bg-office: #3b82f622;
+  --bg-warehouse: #f59e0b22;
+  --bg-store: #10b98122;
+  --bg-plant: #f9731622;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Layout dimensions */
+  --navbar-height: 46px;
+  --subheader-height: 42px;
+  --rail-width: 50px;
+  --sub-sidebar-width: 210px;
+  --sidebar-total-width: calc(var(--rail-width) + var(--sub-sidebar-width));
+}
+
+/* Utility classes */
+.text-primary { color: var(--color-primary); }
+.bg-surface { background: var(--color-surface); }
+.border { border: 1px solid var(--color-border); }
+.rounded-sm { border-radius: var(--radius-sm); }
+.rounded-md { border-radius: var(--radius-md); }
+.rounded-lg { border-radius: var(--radius-lg); }
